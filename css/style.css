@@ -10,3 +10,41 @@ h1 {
 span {
     color: blueviolet;
 }
+
+#header {
+    height: 80px;
+    background-color: rgb(33, 101, 165);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.sidebar {
+    height: 400px;
+    width: 120px;
+    background-color: rgb(64, 117, 167);
+}
+
+#content  {
+    height: 400px;
+    width: 680px;
+    background-color: rgb(126, 152, 177);
+    /* float: right; */
+    /* grid:; */
+}
+
+#footer {
+    height: 150px;
+    background-color: rgb(64, 117, 167);
+    color: antiquewhite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.flex-row {
+    display: flex;
+}
+
+
+
